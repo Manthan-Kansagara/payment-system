@@ -1,0 +1,10 @@
+{
+  "docs": ["handbook.md", "interview.md", "visual.md", "cheatsheet.md"],
+  "postgres_image": "postgres:17-alpine",
+  "default_db": "shop",
+  "databases": {"shop": {"setup": [{"file": "tools/check_setup.sql"}]}},
+  "overrides": [
+    {"file": "handbook.md", "contains": "\"receipt\": payment.id.hex", "expect": "skip", "reason": "Excerpt of backend/app/gateways/razorpay.py. The full code runs in backend/tests against the demo gateway."},
+    {"file": "handbook.md", "contains": "client.v1.checkout.sessions.create", "expect": "skip", "reason": "Shortened excerpt of backend/app/gateways/stripe.py. The full code runs in backend/tests against the demo gateway."}
+  ]
+}

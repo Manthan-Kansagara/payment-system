@@ -1,0 +1,874 @@
+{
+ "outputs": {
+  "handbook.md": [
+   "Online_Payments_Learning_Handbook.pdf"
+  ],
+  "interview.md": [
+   "Online_Payments_Interview_Answer_Guide.pdf"
+  ],
+  "visual.md": [
+   "Online_Payments_Visual_Learning_Guide.pdf"
+  ],
+  "cheatsheet.md": [
+   "Online_Payments_Revision_Cheat_Sheet.pdf"
+  ]
+ },
+ "topics": [
+  {
+   "topic": "Order, popup, signature check",
+   "source": "Razorpay docs: Standard Checkout",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "4.2 Razorpay step by step",
+   "terms": [
+    "receipt",
+    "checkout.options"
+   ]
+  },
+  {
+   "topic": "Order, popup, signature check",
+   "source": "Razorpay docs: Standard Checkout",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "5.2 HMAC in one minute",
+   "terms": [
+    "order_id"
+   ]
+  },
+  {
+   "topic": "Order, popup, signature check",
+   "source": "Razorpay docs: Standard Checkout",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Signatures (all HMAC-SHA256)",
+   "terms": [
+    "Key secret"
+   ]
+  },
+  {
+   "topic": "Order, popup, signature check",
+   "source": "Razorpay docs: Standard Checkout",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "4. Checkout",
+   "terms": [
+    "Popup: Razorpay"
+   ]
+  },
+  {
+   "topic": "Many attempts per order",
+   "source": "Razorpay docs: Orders",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "4.2 Razorpay step by step",
+   "terms": [
+    "many payments"
+   ]
+  },
+  {
+   "topic": "Receipt length, minimum amount",
+   "source": "Razorpay docs: Orders",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "40 characters"
+   ]
+  },
+  {
+   "topic": "Receipt length, minimum amount",
+   "source": "Razorpay docs: Orders",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.5 Razorpay or Stripe?",
+   "terms": [
+    "₹1.00"
+   ]
+  },
+  {
+   "topic": "Authorize, capture, automatic refund after 3 days",
+   "source": "Razorpay docs: Capture settings",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.2 The life of one payment",
+   "terms": [
+    "3 days"
+   ]
+  },
+  {
+   "topic": "Authorize, capture, automatic refund after 3 days",
+   "source": "Razorpay docs: Capture settings",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "3 days"
+   ]
+  },
+  {
+   "topic": "Authorize, capture, automatic refund after 3 days",
+   "source": "Razorpay docs: Capture settings",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "1. How online payments work",
+   "terms": [
+    "3 days without capture"
+   ]
+  },
+  {
+   "topic": "Refunds, states, idempotency header",
+   "source": "Razorpay docs: Refunds",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.1 Refunds",
+   "terms": [
+    "processed"
+   ]
+  },
+  {
+   "topic": "Refunds, states, idempotency header",
+   "source": "Razorpay docs: Refunds",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "6.2 Keys in this project",
+   "terms": [
+    "X-Refund-Idempotency"
+   ]
+  },
+  {
+   "topic": "Refunds, states, idempotency header",
+   "source": "Razorpay docs: Refunds",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Two providers",
+   "terms": [
+    "X-Refund-Idempotency"
+   ]
+  },
+  {
+   "topic": "Webhook validation, 5 s, 24 h, no localhost",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "5.4 Receive fast, work later",
+   "terms": [
+    "5 seconds",
+    "24 hours"
+   ]
+  },
+  {
+   "topic": "Webhook validation, 5 s, 24 h, no localhost",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "24 hours, then disabled"
+   ]
+  },
+  {
+   "topic": "Webhook validation, 5 s, 24 h, no localhost",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 3: Webhooks and signatures",
+   "terms": [
+    "five seconds"
+   ]
+  },
+  {
+   "topic": "Duplicate and unordered events",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "5.4 Receive fast, work later",
+   "terms": [
+    "shuffled"
+   ]
+  },
+  {
+   "topic": "Duplicate and unordered events",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "What if",
+   "terms": [
+    "Wrong sequence"
+   ]
+  },
+  {
+   "topic": "Events to subscribe",
+   "source": "Razorpay docs: Webhooks",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "5.5 Which events to choose",
+   "terms": [
+    "order.paid"
+   ]
+  },
+  {
+   "topic": "Settlement cycle and fees",
+   "source": "Razorpay docs: Settlements, Pricing",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.4 What it costs",
+   "terms": [
+    "976.40"
+   ]
+  },
+  {
+   "topic": "Settlement cycle and fees",
+   "source": "Razorpay docs: Settlements, Pricing",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "₹23.60"
+   ]
+  },
+  {
+   "topic": "Disputes",
+   "source": "Razorpay docs: Disputes",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.5 Disputes",
+   "terms": [
+    "chargeback"
+   ]
+  },
+  {
+   "topic": "Disputes",
+   "source": "Razorpay docs: Disputes",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Words",
+   "terms": [
+    "Chargeback"
+   ]
+  },
+  {
+   "topic": "Disputes",
+   "source": "Razorpay docs: Disputes",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 5: Refunds and difficult cases",
+   "terms": [
+    "chargeback"
+   ]
+  },
+  {
+   "topic": "Test cards and UPI ids",
+   "source": "Razorpay docs: Test data",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "9.3 Real test mode",
+   "terms": [
+    "success@razorpay"
+   ]
+  },
+  {
+   "topic": "Test cards and UPI ids",
+   "source": "Razorpay docs: Test data",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Test data",
+   "terms": [
+    "success@razorpay"
+   ]
+  },
+  {
+   "topic": "Checkout Session, payment_status",
+   "source": "Stripe docs: Fulfill orders",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "4.3 Stripe step by step",
+   "terms": [
+    "payment_status"
+   ]
+  },
+  {
+   "topic": "Checkout Session, payment_status",
+   "source": "Stripe docs: Fulfill orders",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Two providers",
+   "terms": [
+    "payment_status"
+   ]
+  },
+  {
+   "topic": "Checkout Session, payment_status",
+   "source": "Stripe docs: Fulfill orders",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 2: Basics",
+   "terms": [
+    "payment_status"
+   ]
+  },
+  {
+   "topic": "Session expiry",
+   "source": "Stripe docs: Checkout Sessions",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.2 Money that arrives at the wrong moment",
+   "terms": [
+    "expire"
+   ]
+  },
+  {
+   "topic": "Session expiry",
+   "source": "Stripe docs: Checkout Sessions",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Two providers",
+   "terms": [
+    "expire"
+   ]
+  },
+  {
+   "topic": "Webhook signature with timestamp",
+   "source": "Stripe docs: Webhooks",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "5.2 HMAC in one minute",
+   "terms": [
+    "timestamp"
+   ]
+  },
+  {
+   "topic": "Webhook signature with timestamp",
+   "source": "Stripe docs: Webhooks",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Signatures (all HMAC-SHA256)",
+   "terms": [
+    "5 minutes"
+   ]
+  },
+  {
+   "topic": "Idempotent requests",
+   "source": "Stripe docs: Idempotent requests",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "6.2 Keys in this project",
+   "terms": [
+    "24 hours"
+   ]
+  },
+  {
+   "topic": "Idempotent requests",
+   "source": "Stripe docs: Idempotent requests",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "255"
+   ]
+  },
+  {
+   "topic": "Refund states, fee not returned",
+   "source": "Stripe docs: Refunds",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Two providers",
+   "terms": [
+    "requires_action"
+   ]
+  },
+  {
+   "topic": "Refund states, fee not returned",
+   "source": "Stripe docs: Refunds",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.4 What it costs",
+   "terms": [
+    "not returned"
+   ]
+  },
+  {
+   "topic": "Disputes",
+   "source": "Stripe docs: Disputes",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.5 Disputes",
+   "terms": [
+    "120 days"
+   ]
+  },
+  {
+   "topic": "Test cards",
+   "source": "Stripe docs: Testing",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "9.3 Real test mode",
+   "terms": [
+    "4242 4242 4242 4242"
+   ]
+  },
+  {
+   "topic": "Test cards",
+   "source": "Stripe docs: Testing",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Test data",
+   "terms": [
+    "4242 4242 4242 4242"
+   ]
+  },
+  {
+   "topic": "Invitation only in India",
+   "source": "Stripe docs: India",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.5 Razorpay or Stripe?",
+   "terms": [
+    "invitation"
+   ]
+  },
+  {
+   "topic": "Invitation only in India",
+   "source": "Stripe docs: India",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Two providers",
+   "terms": [
+    "invitation"
+   ]
+  },
+  {
+   "topic": "Restricted keys",
+   "source": "Stripe docs: Keys",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "8.3 Keys",
+   "terms": [
+    "restricted key"
+   ]
+  },
+  {
+   "topic": "Restricted keys",
+   "source": "Stripe docs: Keys",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 6: Security",
+   "terms": [
+    "restricted key"
+   ]
+  },
+  {
+   "topic": "Subscriptions",
+   "source": "Razorpay and Stripe docs: Subscriptions",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "10.1 Subscriptions",
+   "terms": [
+    "mandate",
+    "past_due"
+   ]
+  },
+  {
+   "topic": "Subscriptions",
+   "source": "Razorpay and Stripe docs: Subscriptions",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "10. Extensions (extra)",
+   "terms": [
+    "simplified subscription"
+   ]
+  },
+  {
+   "topic": "Marketplaces",
+   "source": "Razorpay Route, Stripe Connect",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "10.2 Marketplaces",
+   "terms": [
+    "Route",
+    "Connect"
+   ]
+  },
+  {
+   "topic": "Two factors from 1 April 2026",
+   "source": "RBI directions, 25 September 2025",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "1.3 UPI, cards and the second factor",
+   "terms": [
+    "1 April 2026"
+   ]
+  },
+  {
+   "topic": "Two factors from 1 April 2026",
+   "source": "RBI directions, 25 September 2025",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Security",
+   "terms": [
+    "1 April 2026"
+   ]
+  },
+  {
+   "topic": "Two factors from 1 April 2026",
+   "source": "RBI directions, 25 September 2025",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 8: Quick questions",
+   "terms": [
+    "Two factors"
+   ]
+  },
+  {
+   "topic": "Card storage",
+   "source": "RBI directions, card data",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "8.1 Card data stays away from you",
+   "terms": [
+    "last four digits"
+   ]
+  },
+  {
+   "topic": "Card storage",
+   "source": "RBI directions, card data",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Security",
+   "terms": [
+    "Last four digits"
+   ]
+  },
+  {
+   "topic": "Card storage",
+   "source": "RBI directions, card data",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 6: Security",
+   "terms": [
+    "last four digits"
+   ]
+  },
+  {
+   "topic": "SAQ A change",
+   "source": "PCI SSC, January 2025",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "8.1 Card data stays away from you",
+   "terms": [
+    "SAQ A",
+    "script attacks"
+   ]
+  },
+  {
+   "topic": "SAQ A change",
+   "source": "PCI SSC, January 2025",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Security",
+   "terms": [
+    "SAQ A"
+   ]
+  },
+  {
+   "topic": "Integer money",
+   "source": "backend/app/core/money.py, examples/01",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "3.1 Money is a whole number",
+   "terms": [
+    "smallest unit"
+   ]
+  },
+  {
+   "topic": "Integer money",
+   "source": "backend/app/core/money.py, examples/01",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "The six rules",
+   "terms": [
+    "paise"
+   ]
+  },
+  {
+   "topic": "GST inside the price",
+   "source": "backend/app/core/money.py, examples/01",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "3.2 GST inside the price",
+   "terms": [
+    "₹18"
+   ]
+  },
+  {
+   "topic": "GST inside the price",
+   "source": "backend/app/core/money.py, examples/01",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Numbers",
+   "terms": [
+    "₹18"
+   ]
+  },
+  {
+   "topic": "Stock and last item",
+   "source": "order_service.py, examples/04",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "3.4 Selling the last item once",
+   "terms": [
+    "deadlock"
+   ]
+  },
+  {
+   "topic": "Stock and last item",
+   "source": "order_service.py, examples/04",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "SQL to remember",
+   "terms": [
+    "stock - 1"
+   ]
+  },
+  {
+   "topic": "Stock and last item",
+   "source": "order_service.py, examples/04",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "3. Money and stock",
+   "terms": [
+    "sold out"
+   ]
+  },
+  {
+   "topic": "Limits per buyer",
+   "source": "order_service.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "3.5 Reserve, then release",
+   "terms": [
+    "5 open orders",
+    "20 units"
+   ]
+  },
+  {
+   "topic": "Three doors, one sync",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "4.4 Three doors, one function",
+   "terms": [
+    "sync"
+   ]
+  },
+  {
+   "topic": "Three doors, one sync",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "4. Checkout",
+   "terms": [
+    "Three doors"
+   ]
+  },
+  {
+   "topic": "Three doors, one sync",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "The six rules",
+   "terms": [
+    "same function"
+   ]
+  },
+  {
+   "topic": "Three doors, one sync",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 3: Webhooks and signatures",
+   "terms": [
+    "scheduled check"
+   ]
+  },
+  {
+   "topic": "Outbox and SKIP LOCKED",
+   "source": "jobs.py, examples/06",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "6.4 The outbox: a job queue in the database",
+   "terms": [
+    "SKIP LOCKED"
+   ]
+  },
+  {
+   "topic": "Outbox and SKIP LOCKED",
+   "source": "jobs.py, examples/06",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "SQL to remember",
+   "terms": [
+    "SKIP LOCKED"
+   ]
+  },
+  {
+   "topic": "Outbox and SKIP LOCKED",
+   "source": "jobs.py, examples/06",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "6. Retries and jobs",
+   "terms": [
+    "outbox"
+   ]
+  },
+  {
+   "topic": "Outbox and SKIP LOCKED",
+   "source": "jobs.py, examples/06",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 4: Consistency",
+   "terms": [
+    "outbox"
+   ]
+  },
+  {
+   "topic": "Commit before calling",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "6.3 Commit, call, save",
+   "terms": [
+    "transaction"
+   ]
+  },
+  {
+   "topic": "Commit before calling",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "The six rules",
+   "terms": [
+    "commit"
+   ]
+  },
+  {
+   "topic": "Paid twice or late",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.2 Money that arrives at the wrong moment",
+   "terms": [
+    "Paid twice"
+   ]
+  },
+  {
+   "topic": "Paid twice or late",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "What if",
+   "terms": [
+    "Paid twice"
+   ]
+  },
+  {
+   "topic": "Paid twice or late",
+   "source": "payment_service.py",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "7. Refunds and late money",
+   "terms": [
+    "already paid"
+   ]
+  },
+  {
+   "topic": "Reconciliation",
+   "source": "worker.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "7.4 Reconciliation",
+   "terms": [
+    "4 days"
+   ]
+  },
+  {
+   "topic": "Reconciliation",
+   "source": "worker.py",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 5: Refunds and difficult cases",
+   "terms": [
+    "four days"
+   ]
+  },
+  {
+   "topic": "Settings that refuse to start",
+   "source": "core/config.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "8.4 Settings that refuse to start",
+   "terms": [
+    "APP_ENV=production"
+   ]
+  },
+  {
+   "topic": "Sign-in through auth-system",
+   "source": "core/identity.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "8.6 Who is the buyer?",
+   "terms": [
+    "AUTH_MODE=authkit"
+   ]
+  },
+  {
+   "topic": "Demo gateway",
+   "source": "scripts/demo_gateway.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "9.2 The demo gateway",
+   "terms": [
+    "really signed"
+   ]
+  },
+  {
+   "topic": "Demo gateway",
+   "source": "scripts/demo_gateway.py",
+   "status": "covered",
+   "file": "visual.md",
+   "heading": "9. Testing and going live",
+   "terms": [
+    "Demo gateway"
+   ]
+  },
+  {
+   "topic": "Changes during a network call",
+   "source": "payment_service.py, tests/test_races.py",
+   "status": "covered",
+   "file": "handbook.md",
+   "heading": "6.6 What changes while you wait",
+   "terms": [
+    "in progress"
+   ]
+  },
+  {
+   "topic": "Changes during a network call",
+   "source": "payment_service.py, tests/test_races.py",
+   "status": "covered",
+   "file": "cheatsheet.md",
+   "heading": "Traps",
+   "terms": [
+    "read again"
+   ]
+  },
+  {
+   "topic": "Changes during a network call",
+   "source": "payment_service.py, tests/test_races.py",
+   "status": "covered",
+   "file": "interview.md",
+   "heading": "Part 9: Tell me about your project",
+   "terms": [
+    "hardest bug"
+   ]
+  }
+ ]
+}

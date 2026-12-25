@@ -1,0 +1,1 @@
+{"name":"python-pdf-design","private":true,"type":"module","dependencies":{"highlight.js":"^11.13.0","marked":"^18.4.4","pdf-lib":"^1.17.1","playwright-core":"^1.66.1"}}

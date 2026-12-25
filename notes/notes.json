@@ -1,0 +1,10 @@
+{
+ "name": "Online Payments",
+ "versions": "Razorpay API v1 · Stripe API 2026-12-16.endive · FastAPI · PostgreSQL 17 · December 2026",
+ "blurbs": {
+  "handbook": "Online Payments from first principles to production.",
+  "interview": "How to approach a question, how deep to go, and a spoken answer for each one.",
+  "visual": "Diagrams, flowcharts and mind maps in the same order as the handbook.",
+  "cheatsheet": "Everything on a few pages for the night before."
+ }
+}
