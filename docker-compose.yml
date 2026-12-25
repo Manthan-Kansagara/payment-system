@@ -1,0 +1,77 @@
+# docker compose up -d db mail         -> only what local development needs
+# docker compose --profile app up -d   -> the whole shop on http://localhost:8180
+name: payment-system
+
+x-api: &api
+  profiles: [app]
+  build: ./backend
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    DATABASE_URL: postgresql+psycopg://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/payments
+    SMTP_HOST: ${SMTP_HOST:-mail}
+    SMTP_PORT: ${SMTP_PORT:-1025}
+    FRONTEND_URL: ${FRONTEND_URL:-http://localhost:8180}
+    DEMO_GATEWAY_SERVER_URL: http://demo-gateway:8190
+
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: payments
+    ports: ["127.0.0.1:5439:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/init-test-db.sql:/docker-entrypoint-initdb.d/init-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d payments"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # Catches every email in development. Read them at http://localhost:8026
+  mail:
+    image: axllent/mailpit:v1.27
+    ports: ["127.0.0.1:1026:1025", "127.0.0.1:8026:8025"]
+
+  # Stands in for Razorpay and Stripe, so everything works without an account.
+  demo-gateway:
+    profiles: [app]
+    build: ./backend
+    command: [".venv/bin/uvicorn", "scripts.demo_gateway:app", "--host", "0.0.0.0", "--port", "8190"]
+    environment:
+      WEBHOOK_BASE_URL: http://api:8100/api/webhooks
+      BROWSER_URL: http://localhost:8190
+    ports: ["127.0.0.1:8190:8190"]
+    healthcheck:
+      test: [CMD, .venv/bin/python, -c, "import socket; socket.create_connection(('127.0.0.1', 8190), 2)"]
+      interval: 3s
+      retries: 10
+
+  api:
+    <<: *api
+    depends_on:
+      db: {condition: service_healthy}
+      mail: {condition: service_started}
+
+  worker:
+    <<: *api
+    command: [".venv/bin/python", "-m", "app.worker"]
+    healthcheck: {disable: true}
+    depends_on:
+      api: {condition: service_healthy}  # the API container runs the migrations
+
+  web:
+    profiles: [app]
+    build: ./frontend
+    environment:
+      # With real keys, set this to https://*.razorpay.com in .env
+      PAYMENT_ORIGINS: ${PAYMENT_ORIGINS:-http://localhost:8190}
+    ports: ["127.0.0.1:8180:80"]
+    depends_on: [api]
+
+volumes:
+  pgdata:
